@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIS Studios – Next-Generation Commercial Production</title>
+    <meta name="description" content="AXIS Studios delivers agency-quality commercials in days, not months—at a fraction of the cost—by replacing traditional filming with AI.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #A855F7, #6366F1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Simple Scroll Animation Setup */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .scroll-animate.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .aspect-w-16 { position: relative; padding-bottom: 56.25%; }
+        .aspect-w-16 > iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 0.5rem; }
+        details > summary { list-style: none; cursor: pointer; }
+        details > summary::-webkit-details-marker { display: none; }
+        details > summary::after { content: '+'; float: right; font-size: 1.5em; line-height: 1; transition: transform 0.3s ease; }
+        details[open] > summary::after { transform: rotate(45deg); }
+    </style>
+</head>
+<body class="bg-black text-gray-200 antialiased">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black/50 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold tracking-tighter text-white">AXIS <span class="gradient-text">Studios</span></a>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                <a href="#how-it-works" class="text-gray-300 hover:text-violet-400 transition-colors">How It Works</a>
+                <a href="#portfolio" class="text-gray-300 hover:text-violet-400 transition-colors">Our Work</a>
+                <a href="#contact" class="bg-violet-600 hover:bg-violet-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors">Start Your Project</a>
+            </nav>
+            <button class="md:hidden text-white"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg></button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="hero" class="relative h-screen flex items-center justify-center text-center overflow-hidden bg-black">
+            <div class="absolute inset-0 z-0 opacity-40">
+                <iframe src="https://player.vimeo.com/video/1122898890?background=1&autoplay=1&loop=1&byline=0&title=0&muted=1" frameborder="0" allow="autoplay; fullscreen" class="w-full h-full object-cover"></iframe>
+            </div>
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <div class="relative z-20 container mx-auto px-6 pt-20">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight tracking-tighter">Agency-Quality Commercials.</h1>
+                <h2 class="text-4xl md:text-6xl font-extrabold gradient-text leading-tight tracking-tighter mt-2">Delivered in 48 Hours.</h2>
+                <p class="mt-6 max-w-2xl mx-auto text-lg text-gray-300">A new era of production is here. Fast, affordable, and uncompromising on quality.</p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-transform transform hover:scale-105 duration-300">Start Your AI Commercial</a>
+                    <a href="#contact" class="bg-gray-700/50 border border-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-colors duration-300">Book a 15-Min Strategy Call</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="py-24 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 scroll-animate">
+                    <h3 class="text-base font-semibold uppercase tracking-wider text-violet-400">Our Process</h3>
+                    <p class="text-3xl md:text-4xl font-extrabold text-white mt-2">From Brief to Broadcast in 4 Steps.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="scroll-animate" style="transition-delay: 100ms;"><div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-800 border-2 border-violet-500 text-violet-400 mx-auto mb-4 text-2xl font-bold">1</div><h4 class="text-xl font-bold text-white">Submit Your Brief</h4><p class="text-gray-400 mt-2">Share your product, goals, and target audience. The more detail, the better our AI can tailor your ad.</p></div>
+                    <div class="scroll-animate" style="transition-delay: 200ms;"><div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-800 border-2 border-violet-500 text-violet-400 mx-auto mb-4 text-2xl font-bold">2</div><h4 class="text-xl font-bold text-white">AI-Powered Creation</h4><p class="text-gray-400 mt-2">We generate scripts, hooks, and stunning raw footage using a suite of advanced AI models.</p></div>
+                    <div class="scroll-animate" style="transition-delay: 300ms;"><div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-800 border-2 border-violet-500 text-violet-400 mx-auto mb-4 text-2xl font-bold">3</div><h4 class="text-xl font-bold text-white">Professional Polish</h4><p class="text-gray-400 mt-2">Our expert editors refine the footage, adding branding, captions, music, and a polished final touch.</p></div>
+                    <div class="scroll-animate" style="transition-delay: 400ms;"><div class="flex items-center justify-center h-16 w-16 rounded-full bg-gray-800 border-2 border-violet-500 text-violet-400 mx-auto mb-4 text-2xl font-bold">4</div><h4 class="text-xl font-bold text-white">Launch-Ready Delivery</h4><p class="text-gray-400 mt-2">Receive your finished commercial in multiple aspect ratios (16:9, 9:16, 1:1), ready to launch.</p></div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="portfolio" class="py-24 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 scroll-animate">
+                    <h3 class="text-base font-semibold uppercase tracking-wider text-violet-400">Proof, Not Promises</h3>
+                    <p class="text-3xl md:text-4xl font-extrabold text-white mt-2">See Our Work in Action.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="scroll-animate aspect-w-16 shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <iframe src="https://player.vimeo.com/video/1122898911?color=a855f7&title=0&byline=0&portrait=0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="scroll-animate aspect-w-16 shadow-lg transform hover:scale-105 transition-transform duration-300" style="transition-delay: 200ms;">
+                        <iframe src="https://player.vimeo.com/video/1122898890?color=a855f7&title=0&byline=0&portrait=0" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-24 bg-black">
+             <div class="container mx-auto px-6 max-w-3xl">
+                <div class="text-center mb-16 scroll-animate"><h3 class="text-base font-semibold uppercase tracking-wider text-violet-400">Questions? We Have Answers.</h3><p class="text-3xl md:text-4xl font-extrabold text-white mt-2">Frequently Asked Questions</p></div>
+                <div class="space-y-8 scroll-animate">
+                    <div class="faq-card">
+                        <h4 class="text-xl font-bold">What kind of revisions can I make?</h4>
+                        <p class="text-base">We offer one round of editing revisions to tweak pacing, music, or on-screen text. Due to the nature of AI generation, revisions to the core footage itself are limited, but we work closely with you on the concept to ensure we get it right from the start.</p>
+                    </div>
+                    <div class="faq-card" style="transition-delay: 100ms;">
+                        <h4 class="text-xl font-bold">Who owns the rights to the final video?</h4>
+                        <p class="text-base">You do. Upon final delivery and payment, you receive full ownership and a worldwide, perpetual license to use the commercial across any and all media platforms.</p>
+                    </div>
+                    <div class="faq-card" style="transition-delay: 200ms;">
+                        <h4 class="text-xl font-bold">Can you incorporate my existing brand assets?</h4>
+                        <p class="text-base">Absolutely. We require your logo for the branded end card and can incorporate any other assets like product shots, specific fonts, or brand colors into the final edit to ensure brand consistency.</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section id="contact" class="py-24 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 scroll-animate"><h3 class="text-3xl md:text-4xl font-extrabold text-white">Ready to Launch Your Next Campaign?</h3><p class="mt-4 max-w-2xl mx-auto text-lg text-gray-300">Fill out the form below to get started. Our team will get back to you within 24 hours.</p></div>
+                <div class="max-w-xl mx-auto bg-black p-8 rounded-lg border border-gray-800 scroll-animate">
+                    <form action="javascript:void(0);"><div class="grid grid-cols-1 sm:grid-cols-2 gap-6"><div><label for="name" class="block text-sm font-medium text-gray-300">Full Name</label><input type="text" name="name" id="name" required class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"></div><div><label for="company" class="block text-sm font-medium text-gray-300">Company Name</label><input type="text" name="company" id="company" class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"></div></div><div class="mt-6"><label for="email" class="block text-sm font-medium text-gray-300">Email Address</label><input type="email" name="email" id="email" required class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"></div><div class="mt-6"><label for="message" class="block text-sm font-medium text-gray-300">Project Details & Ad Goals</label><textarea name="message" id="message" rows="4" required class="mt-1 block w-full bg-gray-800 border-gray-700 rounded-md py-2 px-3 text-white focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent"></textarea></div><div class="mt-8"><button type="submit" class="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 px-6 rounded-lg text-lg transition-transform transform hover:scale-105 duration-300">Send Project Brief</button></div></form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black border-t border-gray-800">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500"><p class="font-bold text-lg text-gray-300">AXIS <span class="gradient-text">Studios</span></p><p class="text-sm mt-2">The Next Generation of Commercial Production.</p><p class="text-xs mt-4">&copy; 2025 AXIS Studios. All Rights Reserved.</p></div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.scroll-animate');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            animatedElements.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
